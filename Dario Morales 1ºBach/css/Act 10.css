@@ -1,0 +1,14 @@
+a{
+
+    color: aqua;
+    text-decoration: none;
+}
+a :hover { 
+color: orange;
+text-decoration: underline;
+
+}
+
+a:visited {
+    color: blueviolet;
+}
